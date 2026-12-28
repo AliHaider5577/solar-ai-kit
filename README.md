@@ -1,6 +1,8 @@
 # Solar AI Kit
 
-*The third kit of KitProof: AI toolkits that publish their accuracy and cost.*
+*The third kit of [AI Kits by Ali](https://learnaiwithali.com/ai-kits/): AI toolkits that publish their accuracy and cost.*
+
+**Full write-up:** [learnaiwithali.com/projects/solar-ai-kit](https://learnaiwithali.com/projects/solar-ai-kit/)
 
 Are your solar panels giving you what the sun allowed? This kit reads the file from your inverter, compares it with sunlight measured from space, and tells you what is lost, since when, and what it cost.
 
