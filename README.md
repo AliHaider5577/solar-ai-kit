@@ -28,9 +28,8 @@ It also finds the day the loss began, usually to within a day or two, and its si
 Needs Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/AliHaider5577/solar-ai-kit.git && cd solar-ai-kit
 python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install .
+pip install solar-ai-kit
 ```
 
 It is small: it needs only numpy and certifi.
@@ -40,7 +39,8 @@ It is small: it needs only numpy and certifi.
 Try it on a real home:
 
 ```bash
-solar-kit check examples/home.csv --place 52.6,-0.27 --panels 3.92,30,265 \
+curl -LO https://raw.githubusercontent.com/AliHaider5577/solar-ai-kit/main/examples/home.csv
+solar-kit check home.csv --place 52.6,-0.27 --panels 3.92,30,265 \
   --unit wh --timezone UTC --price 0.25 --currency GBP --out report
 ```
 
@@ -91,7 +91,7 @@ This adds two skills to the project folder, for Claude Code and Codex: **solar-c
 
 ## With your own AI key
 
-Copy `.env.example` to `.env`, fill in one key (Gemini, OpenAI or Claude) and use `explain` like `facts`:
+Put one key into a file named `.env`, as in [.env.example](https://github.com/AliHaider5577/solar-ai-kit/blob/main/.env.example) (Gemini, OpenAI or Claude), and use `explain` like `facts`:
 
 ```bash
 solar-kit explain FILES --place 45.46,9.19 --panels 4.2,35,S --timezone Europe/Rome
@@ -135,6 +135,7 @@ The test code is in [benchmarks](https://github.com/AliHaider5577/solar-ai-kit/t
 ## Develop
 
 ```bash
+git clone https://github.com/AliHaider5577/solar-ai-kit.git && cd solar-ai-kit
 pip install -e ".[dev]"
 ruff check . && pytest
 ```
