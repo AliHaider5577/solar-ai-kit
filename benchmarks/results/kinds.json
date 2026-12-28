@@ -1,0 +1,31 @@
+{
+ "string": {
+  "homes": 43,
+  "first: string": 42,
+  "in the list": 43,
+  "first: dirt": 1
+ },
+ "shade": {
+  "homes": 36,
+  "first: shade": 36,
+  "in the list": 36
+ },
+ "stops": {
+  "homes": 43,
+  "first: stops": 43,
+  "in the list": 43
+ },
+ "limit": {
+  "homes": 43,
+  "first: limit": 42,
+  "in the list": 43,
+  "first: shade": 1
+ },
+ "dirt": {
+  "homes": 43,
+  "first: dirt": 31,
+  "in the list": 43,
+  "first: string": 11,
+  "first: shade": 1
+ }
+}
