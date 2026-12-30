@@ -1,0 +1,74 @@
+name: I tried it on my own system
+description: Tell me what the kit found, or that it found nothing, or that it did not work
+title: "[Result] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying it. Bad results help as much as good ones.
+
+        **This page is public.** Please don't post your address, your coordinates or your production file. The kit prints the name of your file, so check that too.
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      description: Only the country, or a large region.
+      placeholder: Italy
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      description: Size, tilt and direction, and the inverter brand or app if you know it.
+      placeholder: 4.2 kWp, 35 degrees, south, SolarEdge
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: What happened?
+      options:
+        - It found a loss
+        - It said production looks normal
+        - It said there is not enough history
+        - I could not get it to run
+    validations:
+      required: true
+  - type: dropdown
+    id: right
+    attributes:
+      label: Was it right?
+      options:
+        - Yes, I know there was a problem
+        - Yes, I know there was no problem
+        - No, it missed a problem I know about
+        - No, it reported a loss that was not there
+        - I don't know
+    validations:
+      required: true
+  - type: textarea
+    id: cause
+    attributes:
+      label: If there was a problem, what was the cause?
+      description: "For example shade, dirt, a broken panel or an inverter that stopped, and how you know. Please don't climb on the roof or open an inverter to find out."
+  - type: textarea
+    id: output
+    attributes:
+      label: What the kit printed
+      description: Paste the text or the error message, without your file name and coordinates.
+      render: text
+  - type: textarea
+    id: hard
+    attributes:
+      label: What was difficult or unclear?
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: What `solar-kit --version` prints.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed my address, coordinates and file name.
+          required: true
