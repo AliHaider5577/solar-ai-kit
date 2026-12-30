@@ -25,6 +25,8 @@ It also finds the day the loss began, usually to within a day or two, and its si
 
 > Status: early version (0.2).
 
+**Do you have solar panels?** [Try the kit on your own roof and tell me what it found](https://github.com/AliHaider5577/solar-ai-kit/issues/new?template=result.yml). Bad results help too.
+
 ## Install
 
 Needs Python 3.10 or newer.
