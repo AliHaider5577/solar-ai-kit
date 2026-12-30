@@ -1,7 +1,7 @@
 [project]
 name = "solar-ai-kit"
 dynamic = ["version"]
-description = "Finds lost solar production from inverter files and satellite sunlight. Runs on your own computer. By KitProof."
+description = "Finds lost solar production from inverter files and satellite sunlight. Runs on your own computer. By Ali Haider."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
