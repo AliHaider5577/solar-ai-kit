@@ -27,6 +27,7 @@ body:
     attributes:
       label: What happened?
       options:
+        - Please choose
         - It found a loss
         - It said production looks normal
         - It said there is not enough history
@@ -38,6 +39,7 @@ body:
     attributes:
       label: Was it right?
       options:
+        - Please choose
         - Yes, I know there was a problem
         - Yes, I know there was no problem
         - No, it missed a problem I know about
